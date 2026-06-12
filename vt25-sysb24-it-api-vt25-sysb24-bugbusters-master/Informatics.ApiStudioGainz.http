@@ -1,0 +1,6 @@
+@Informatics.ApiStudioGainz_HostAddress = http://localhost:5163
+
+GET {{Informatics.ApiStudioGainz_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
